@@ -1,0 +1,2471 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="আইডিয়াল সমাজকল্যাণ সংঘ — Ideal Social Welfare Organisation is an independent social organisation based in Monirampur, Jessore, Bangladesh working for community development, education, and welfare.">
+<meta property="og:title" content="আইডিয়াল সমাজকল্যাণ সংঘ — Ideal Social Welfare Organisation">
+<meta property="og:description" content="An independent social organisation dedicated to community development, education, and welfare in Monirampur, Jessore, Bangladesh.">
+<title>আইডিয়াল সমাজকল্যাণ সংঘ — Ideal Social Welfare Organisation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-primary: #1a6b3a;
+  --color-primary-dark: #145a30;
+  --color-primary-light: #e8f5ee;
+  --color-accent: #f5a623;
+  --color-accent-light: #fef6e4;
+  --color-text: #1a1a1a;
+  --color-text-light: #555;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8faf9;
+  --font-bengali: 'Hind Siliguri', 'Noto Sans Bengali', 'Bangla MN', sans-serif;
+  --font-english: 'Inter', 'Hind Siliguri', sans-serif;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 20px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
+  --radius: 8px;
+  --transition: 0.3s ease;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: var(--font-bengali);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-bengali);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: var(--color-text);
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--color-text-light);
+  max-width: 600px;
+  margin: 0 auto 48px;
+  font-size: 0.95rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: var(--radius);
+  font-family: var(--font-bengali);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: 2px solid transparent;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn-secondary:hover {
+  background: var(--color-accent);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* ===== LANGUAGE TOGGLE ===== */
+.lang-bn, .lang-en {
+  display: inline;
+}
+
+/* Default (Bengali mode): Bengali primary, English subtitle */
+.lang-en {
+  font-family: var(--font-english);
+}
+
+/* Nav links: show only active language */
+.navbar__links .lang-en,
+.navbar__mobile-menu .lang-en {
+  display: none;
+}
+
+body.lang-en .navbar__links .lang-en,
+body.lang-en .navbar__mobile-menu .lang-en {
+  display: inline;
+}
+
+body.lang-en .navbar__links .lang-bn,
+body.lang-en .navbar__mobile-menu .lang-bn {
+  display: none;
+}
+
+h1 .lang-en, h2 .lang-en, h3 .lang-en, h4 .lang-en {
+  font-size: 0.6em;
+  font-weight: 500;
+  color: var(--color-text-light);
+  display: block;
+  margin-top: 2px;
+}
+
+.hero__title .lang-en {
+  font-size: 0.5em;
+  font-weight: 500;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.hero__tagline .lang-en {
+  display: block;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+.stat-item__label .lang-en {
+  display: block;
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+/* English mode: English primary, Bengali subtitle */
+body.lang-en h1 .lang-bn,
+body.lang-en h2 .lang-bn,
+body.lang-en h3 .lang-bn,
+body.lang-en h4 .lang-bn {
+  font-size: 0.6em;
+  font-weight: 500;
+  color: var(--color-text-light);
+  display: block;
+  margin-top: 2px;
+}
+
+body.lang-en h1 .lang-en,
+body.lang-en h2 .lang-en,
+body.lang-en h3 .lang-en,
+body.lang-en h4 .lang-en {
+  font-family: var(--font-english);
+  font-size: 1em;
+  font-weight: 700;
+  color: var(--color-text);
+  display: block;
+  margin-top: 0;
+}
+
+body.lang-en .hero__title .lang-bn {
+  font-size: 0.5em;
+  font-weight: 500;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+body.lang-en .hero__title .lang-en {
+  font-family: var(--font-english);
+  font-size: 1em;
+  font-weight: 700;
+  opacity: 1;
+  margin-top: 0;
+}
+
+body.lang-en .hero__tagline .lang-bn {
+  display: block;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+body.lang-en .hero__tagline .lang-en {
+  display: inline;
+  opacity: 0.9;
+}
+
+body.lang-en .stat-item__label .lang-bn {
+  display: block;
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+body.lang-en .stat-item__label .lang-en {
+  display: inline;
+  opacity: 0.9;
+}
+
+body.lang-en .section-subtitle .lang-bn {
+  display: inline;
+}
+
+body.lang-en .section-subtitle .lang-en {
+  display: inline;
+}
+
+body.lang-en .section-subtitle.bn-only {
+  display: none;
+}
+
+body.lang-en .section-subtitle.en-only {
+  display: block;
+}
+
+body.lang-en .section-subtitle .en-only-text {
+  display: inline;
+}
+
+.section-subtitle .en-only-text {
+  display: none;
+}
+
+body.lang-en .section-subtitle .bn-only-text {
+  display: none;
+}
+
+body.lang-en .about__card p.lang-en,
+body.lang-en .card-program p.lang-en {
+  display: block;
+}
+
+.about__card p.lang-en,
+.card-program p.lang-en {
+  display: none;
+}
+
+body.lang-en .about__card p.lang-bn,
+body.lang-en .card-program p.lang-bn {
+  display: none;
+}
+
+body.lang-en .involved__info p.lang-en {
+  display: block;
+}
+
+.involved__info p.lang-en {
+  display: none;
+}
+
+body.lang-en .involved__info p.lang-bn {
+  display: none;
+}
+
+/* Toggle button */
+.lang-toggle {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all var(--transition);
+  font-family: var(--font-english);
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+.navbar.scrolled .lang-toggle {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.lang-toggle:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.navbar.scrolled .lang-toggle:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.lang-toggle:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 16px 0;
+  transition: all var(--transition);
+  background: transparent;
+}
+
+.navbar.scrolled {
+  background: var(--color-bg);
+  box-shadow: var(--shadow-sm);
+  padding: 10px 0;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar__logo {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  transition: color var(--transition);
+}
+
+.navbar__logo span {
+  display: block;
+  font-family: var(--font-english);
+  font-size: 0.55em;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.navbar.scrolled .navbar__logo {
+  color: var(--color-primary);
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar__links {
+  display: none;
+  list-style: none;
+  gap: 28px;
+}
+
+.navbar__links a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.9);
+  transition: color var(--transition);
+  position: relative;
+  padding: 4px 0;
+}
+
+.navbar__links a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-accent);
+  transition: width var(--transition);
+}
+
+.navbar__links a:hover::after,
+.navbar__links a.active::after {
+  width: 100%;
+}
+
+.navbar.scrolled .navbar__links a {
+  color: var(--color-text);
+}
+
+.navbar.scrolled .navbar__links a.active {
+  color: var(--color-primary);
+}
+
+.navbar__hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001;
+}
+
+.navbar__hamburger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+  transition: all var(--transition);
+}
+
+.navbar.scrolled .navbar__hamburger span {
+  background: var(--color-text);
+}
+
+.navbar__hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+
+.navbar__hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -6px);
+}
+
+.navbar__mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: var(--color-bg);
+  box-shadow: var(--shadow-md);
+  padding: 20px 0;
+  list-style: none;
+}
+
+.navbar__mobile-menu.open {
+  display: block;
+}
+
+.navbar__mobile-menu a {
+  display: block;
+  padding: 12px 5%;
+  font-weight: 500;
+  color: var(--color-text);
+  transition: all var(--transition);
+}
+
+.navbar__mobile-menu a:hover,
+.navbar__mobile-menu a.active {
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, #0d4a25 0%, #1a6b3a 40%, #1e7a42 70%, #0d4a25 100%);
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  padding: 100px 0 60px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: var(--color-bg);
+  clip-path: ellipse(55% 100% at 50% 100%);
+}
+
+.hero__wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero__wave-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.03);
+}
+
+.hero__wave-circle:nth-child(1) {
+  width: 600px; height: 600px;
+  bottom: -200px; right: -100px;
+  animation: heroFloat 8s ease-in-out infinite;
+}
+
+.hero__wave-circle:nth-child(2) {
+  width: 400px; height: 400px;
+  top: -100px; left: -100px;
+  animation: heroFloat 10s ease-in-out infinite reverse;
+}
+
+.hero__wave-circle:nth-child(3) {
+  width: 300px; height: 300px;
+  top: 30%; right: 10%;
+  animation: heroFloat 12s ease-in-out infinite 2s;
+}
+
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-30px) scale(1.05); }
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.hero__badge {
+  display: inline-block;
+  background: rgba(245,166,35,0.2);
+  border: 1px solid rgba(245,166,35,0.4);
+  color: var(--color-accent);
+  padding: 6px 20px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.hero__title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.hero__tagline {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 36px;
+  line-height: 1.6;
+}
+
+.hero__buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero__buttons .btn-secondary {
+  color: #fff;
+  border-color: rgba(255,255,255,0.5);
+}
+
+.hero__buttons .btn-secondary:hover {
+  background: #fff;
+  color: var(--color-primary);
+  border-color: #fff;
+}
+
+/* Slider */
+.hero__slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero__track {
+  display: flex;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.hero__slide {
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  min-height: calc(100dvh - 160px);
+}
+
+.hero__slide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(13,74,37,0.5) 0%, rgba(13,74,37,0.65) 100%);
+  z-index: 1;
+}
+
+.hero__slide-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  padding: 20px;
+}
+
+.hero__slide-badge {
+  display: inline-block;
+  background: rgba(245,166,35,0.25);
+  border: 1px solid rgba(245,166,35,0.6);
+  color: #ffd96a;
+  padding: 8px 24px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 28px;
+  animation: badgePulse 2.5s ease-in-out infinite;
+  text-shadow: 0 0 10px rgba(245,166,35,0.4);
+}
+
+@keyframes badgePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245,166,35,0.3); }
+  50% { box-shadow: 0 0 20px 4px rgba(245,166,35,0.15); }
+}
+
+.hero__slide-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  line-height: 1.2;
+  color: #fff;
+  text-shadow: 0 2px 20px rgba(0,0,0,0.4), 0 0 40px rgba(255,255,255,0.1);
+  animation: titleSlideIn 0.8s ease-out both;
+}
+
+@keyframes titleSlideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero__slide-title .lang-en {
+  text-shadow: none;
+  color: rgba(255,255,255,0.75) !important;
+}
+
+.hero__slide-tagline {
+  font-size: 1.15rem;
+  color: rgba(255,255,255,0.95);
+  margin-bottom: 40px;
+  line-height: 1.7;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.3);
+  animation: taglineSlideIn 0.8s ease-out 0.2s both;
+}
+
+@keyframes taglineSlideIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero__slide-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: buttonsSlideIn 0.8s ease-out 0.4s both;
+}
+
+@keyframes buttonsSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero__slide-buttons .btn-primary {
+  background: linear-gradient(135deg, #1a6b3a, #2d9254);
+  box-shadow: 0 4px 20px rgba(26,107,58,0.5), 0 0 30px rgba(26,107,58,0.2);
+  font-size: 1.05rem;
+  padding: 16px 36px;
+}
+
+.hero__slide-buttons .btn-primary:hover {
+  background: linear-gradient(135deg, #2d9254, #3aad64);
+  box-shadow: 0 6px 30px rgba(26,107,58,0.6), 0 0 40px rgba(26,107,58,0.3);
+  transform: translateY(-3px) scale(1.03);
+}
+
+.hero__slide-buttons .btn-secondary {
+  color: #fff;
+  border-color: rgba(255,255,255,0.6);
+  font-size: 1.05rem;
+  padding: 16px 36px;
+  backdrop-filter: blur(4px);
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero__slide-buttons .btn-secondary:hover {
+  background: rgba(255,255,255,0.95);
+  color: var(--color-primary);
+  border-color: #fff;
+  box-shadow: 0 6px 25px rgba(255,255,255,0.2);
+  transform: translateY(-3px) scale(1.03);
+}
+
+/* Slider arrows */
+.hero__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: #fff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.3rem;
+  transition: all var(--transition);
+  backdrop-filter: blur(4px);
+}
+
+.hero__arrow:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.hero__arrow:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.hero__arrow--prev {
+  left: 16px;
+}
+
+.hero__arrow--next {
+  right: 16px;
+}
+
+/* Slider dots */
+.hero__dots {
+  position: absolute;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+}
+
+.hero__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  padding: 0;
+}
+
+.hero__dot.active {
+  background: var(--color-accent);
+  transform: scale(1.2);
+}
+
+.hero__dot:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .hero__slide-title {
+    font-size: 3.2rem;
+  }
+  .hero__slide-tagline {
+    font-size: 1.25rem;
+  }
+  .hero__arrow {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+  .hero__arrow--prev {
+    left: 30px;
+  }
+  .hero__arrow--next {
+    right: 30px;
+  }
+}
+
+/* Force light text on dark backgrounds */
+/* Hero: Bengali mode - bn is primary (white), en is subtitle (light) */
+.hero h1 .lang-en,
+.hero .hero__slide-tagline .lang-en,
+.hero .hero__slide-badge .lang-en {
+  color: rgba(255,255,255,0.8) !important;
+}
+
+/* Hero: English mode - en is primary (white), bn is subtitle (light) */
+body.lang-en .hero h1 .lang-en { color: #fff !important; }
+body.lang-en .hero h1 .lang-bn { color: rgba(255,255,255,0.8) !important; }
+body.lang-en .hero .hero__slide-tagline .lang-en { color: rgba(255,255,255,0.95) !important; }
+body.lang-en .hero .hero__slide-tagline .lang-bn { color: rgba(255,255,255,0.8) !important; }
+
+/* Stats section */
+.section-stats .lang-en { color: rgba(255,255,255,0.75) !important; }
+.section-stats .stat-item__label .lang-bn { color: rgba(255,255,255,0.9) !important; }
+body.lang-en .section-stats .lang-en { color: rgba(255,255,255,0.9) !important; }
+body.lang-en .section-stats .lang-bn { color: rgba(255,255,255,0.75) !important; }
+
+/* Footer: Bengali mode */
+.footer h3 .lang-en,
+.footer h4 .lang-en {
+  color: rgba(255,255,255,0.7) !important;
+}
+
+/* Footer: English mode */
+body.lang-en .footer h3 .lang-en,
+body.lang-en .footer h4 .lang-en { color: #fff !important; }
+body.lang-en .footer h3 .lang-bn,
+body.lang-en .footer h4 .lang-bn { color: rgba(255,255,255,0.7) !important; }
+
+/* ===== ABOUT ===== */
+.section-about {
+  background: var(--color-bg);
+}
+
+.about__grid {
+  display: grid;
+  gap: 24px;
+}
+
+.about__card {
+  background: var(--color-bg);
+  border: 1px solid #e8ede9;
+  border-radius: var(--radius);
+  padding: 0;
+  text-align: center;
+  transition: all var(--transition);
+  overflow: hidden;
+}
+
+.about__card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.about__card-body {
+  padding: 24px 20px;
+}
+
+.about__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.about__icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background: var(--color-primary-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about__icon svg {
+  width: 30px;
+  height: 30px;
+  fill: var(--color-primary);
+}
+
+.about__card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.about__card p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* ===== PROGRAMS ===== */
+.section-programs {
+  background: var(--color-bg-alt);
+}
+
+.programs__grid {
+  display: grid;
+  gap: 24px;
+}
+
+.card-program {
+  background: var(--color-bg);
+  border-radius: var(--radius);
+  padding: 0;
+  transition: all var(--transition);
+  border: 1px solid #e8ede9;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-program__img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-program__body {
+  padding: 24px 20px;
+  position: relative;
+}
+
+.card-program__body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--color-primary);
+  transform: scaleY(0);
+  transition: transform var(--transition);
+  transform-origin: bottom;
+}
+
+.card-program:hover .card-program__body::before {
+  transform: scaleY(1);
+}
+
+.card-program:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-program__icon {
+  width: 50px;
+  height: 50px;
+  background: var(--color-primary-light);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.involved__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+
+.card-program__icon svg {
+  width: 26px;
+  height: 26px;
+  fill: var(--color-primary);
+}
+
+.card-program h3 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.card-program p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* ===== STATS ===== */
+.section-stats {
+  background: linear-gradient(135deg, #0d4a25, #1a6b3a);
+  color: #fff;
+  padding: 60px 0;
+}
+
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  text-align: center;
+}
+
+.stat-item__number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: var(--font-english);
+  color: var(--color-accent);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat-item__label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ===== GALLERY ===== */
+.section-gallery {
+  background: var(--color-bg);
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.gallery__item {
+  border-radius: var(--radius);
+  height: 200px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition);
+}
+
+.gallery__item:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-lg);
+}
+
+.gallery__item::after {
+  content: '⊕';
+  position: absolute;
+  inset: 0;
+  background: rgba(26,107,58,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #fff;
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.gallery__item:hover::after {
+  opacity: 1;
+}
+
+.gallery__item:nth-child(1) { background: linear-gradient(135deg, #1a6b3a, #2d9254); }
+.gallery__item:nth-child(2) { background: linear-gradient(135deg, #f5a623, #e8932a); }
+.gallery__item:nth-child(3) { background: linear-gradient(135deg, #1a6b3a, #0d4a25); }
+.gallery__item:nth-child(4) { background: linear-gradient(135deg, #2d9254, #1a6b3a); }
+.gallery__item:nth-child(5) { background: linear-gradient(135deg, #e8932a, #f5a623); }
+.gallery__item:nth-child(6) { background: linear-gradient(135deg, #0d4a25, #2d9254); }
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox__content {
+  width: 100%;
+  max-width: 600px;
+  height: 400px;
+  border-radius: var(--radius);
+  position: relative;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 4px 12px;
+  line-height: 1;
+  transition: transform var(--transition);
+}
+
+.lightbox__close:hover {
+  transform: scale(1.2);
+}
+
+.lightbox__caption {
+  color: #fff;
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.95rem;
+}
+
+/* ===== GET INVOLVED ===== */
+.section-involved {
+  background: var(--color-bg-alt);
+}
+
+.involved__content {
+  display: grid;
+  gap: 40px;
+}
+
+.involved__info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+}
+
+.involved__info p {
+  color: var(--color-text-light);
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.involved__info ul {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.involved__info li {
+  padding: 8px 0;
+  padding-left: 28px;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.involved__info li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.volunteer-form {
+  background: var(--color-bg);
+  padding: 32px 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.volunteer-form h3 {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d0d7d2;
+  border-radius: var(--radius);
+  font-family: var(--font-bengali);
+  font-size: 0.95rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  background: var(--color-bg);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(26,107,58,0.15);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-error {
+  color: #c0392b;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  display: none;
+}
+
+.form-group.error input,
+.form-group.error textarea {
+  border-color: #c0392b;
+}
+
+.form-group.error .form-error {
+  display: block;
+}
+
+.volunteer-form .btn {
+  width: 100%;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--color-primary);
+  color: #fff;
+  padding: 16px 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transform: translateX(calc(100% + 40px));
+  transition: transform 0.4s ease;
+  z-index: 3000;
+  max-width: 340px;
+}
+
+.toast.show {
+  transform: translateX(0);
+}
+
+/* ===== CONTACT ===== */
+.section-contact {
+  background: var(--color-bg);
+}
+
+.contact__grid {
+  display: grid;
+  gap: 32px;
+}
+
+.contact__info {
+  display: grid;
+  gap: 24px;
+}
+
+.contact__item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.contact__item-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--color-primary-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact__item-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: var(--color-primary);
+}
+
+.contact__item h4 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.contact__item p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}
+
+.contact__item a {
+  color: var(--color-primary);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.contact__item a:hover {
+  color: var(--color-primary-dark);
+}
+
+.contact__social {
+  margin-top: 8px;
+}
+
+.contact__social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all var(--transition);
+}
+
+.contact__social a:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.contact__social svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.contact__map {
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 300px;
+  box-shadow: var(--shadow-sm);
+}
+
+.contact__map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: linear-gradient(180deg, #0a2615 0%, #0d2e18 40%, #0f3a1d 100%);
+  color: rgba(255,255,255,0.8);
+  padding: 0 0 24px;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  display: block;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent), var(--color-primary));
+  background-size: 200% 100%;
+  animation: footerGradient 4s ease infinite;
+}
+
+@keyframes footerGradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.footer__top {
+  padding: 48px 0 32px;
+}
+
+.footer__grid {
+  display: grid;
+  gap: 32px;
+  margin-bottom: 0;
+}
+
+.footer__brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer__brand-logo img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid rgba(245,166,35,0.4);
+  object-fit: cover;
+}
+
+.footer__brand-logo div h3 {
+  color: #fff;
+  font-size: 1.15rem;
+  margin-bottom: 2px;
+}
+
+.footer__brand-logo div h3 span {
+  font-family: var(--font-english);
+  font-size: 0.55em;
+  font-weight: 500;
+  opacity: 0.7;
+  display: block;
+  margin-top: 2px;
+  color: rgba(255,255,255,0.7) !important;
+}
+
+.footer__brand p {
+  font-size: 0.85rem;
+  line-height: 1.8;
+  opacity: 0.65;
+  margin-top: 0;
+}
+
+.footer__social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.footer__social-link {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+
+.footer__social-link:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(26,107,58,0.4);
+}
+
+.footer__social-link svg {
+  width: 18px;
+  height: 18px;
+  fill: rgba(255,255,255,0.7);
+}
+
+.footer__social-link:hover svg {
+  fill: #fff;
+}
+
+.footer__nav h4 {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer__nav h4::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: var(--color-accent);
+  border-radius: 2px;
+}
+
+.footer__nav ul {
+  list-style: none;
+}
+
+.footer__nav li {
+  margin-bottom: 10px;
+}
+
+.footer__nav a {
+  font-size: 0.9rem;
+  opacity: 0.65;
+  transition: all var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer__nav a::before {
+  content: '›';
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: all var(--transition);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.footer__nav a:hover {
+  opacity: 1;
+  color: var(--color-accent);
+  transform: translateX(4px);
+}
+
+.footer__nav a:hover::before {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.footer__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, var(--color-primary), #2d9254);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 16px;
+  animation: badgeGlow 3s ease-in-out infinite;
+}
+
+@keyframes badgeGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(26,107,58,0.4); }
+  50% { box-shadow: 0 0 15px 3px rgba(26,107,58,0.2); }
+}
+
+.footer__badge::before {
+  content: '●';
+  color: #4ade80;
+  font-size: 0.6em;
+  animation: dotPulse 2s ease-in-out infinite;
+}
+
+@keyframes dotPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.footer__contact-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+  transition: opacity var(--transition);
+}
+
+.footer__contact-item:hover {
+  opacity: 1;
+}
+
+.footer__contact-item svg {
+  width: 16px;
+  height: 16px;
+  fill: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.footer__contact-item a {
+  color: rgba(255,255,255,0.8);
+  transition: color var(--transition);
+}
+
+.footer__contact-item a:hover {
+  color: var(--color-accent);
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 20px 0 0;
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.5;
+}
+
+/* ===== BACK TO TOP ===== */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 46px;
+  height: 46px;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-3px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 576px) {
+  .gallery__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 2.2rem;
+  }
+
+  .about__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .programs__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stat-item__number {
+    font-size: 3rem;
+  }
+
+  .gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery__item {
+    height: 240px;
+  }
+
+  .involved__content {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact__map {
+    height: 100%;
+    min-height: 340px;
+  }
+
+  .footer__grid {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar__links {
+    display: flex;
+  }
+
+  .navbar__hamburger {
+    display: none;
+  }
+
+  .lang-toggle {
+    margin-right: 0;
+    margin-left: 8px;
+  }
+
+  .hero__title {
+    font-size: 3.2rem;
+  }
+
+  .hero__tagline {
+    font-size: 1.25rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container">
+    <nav class="navbar__inner">
+      <a href="#hero" class="navbar__logo" id="navLogo" style="display:flex;align-items:center;gap:10px;">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-1/489915795_663479343107972_5772554673932760917_n.jpg?stp=c67.0.546.546a_dst-jpg_s480x480_tt6&_nc_cat=102&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=jsVmBfe-sQ4Q7kNvwEZsD-K&_nc_oc=AdqAcSJfV1CuHZpZtkvkYxWlsF787rzxqnazQvI_5tBhEtgNCgp_XRjfbY0GHc7HPNM&_nc_zt=24&_nc_ht=scontent.fdac154-1.fna&_nc_gid=44WM_SBu0rHlBAvbdLGVKw&_nc_ss=7b289&oh=00_Af4nQ_eEU04zsxxEbC1O6hVBmhQ80-RxRR48Zyy5GOktZg&oe=6A0B3AE7" alt="Logo" style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;">
+        <div>
+          <span class="lang-bn" style="display:block;">আইডিয়াল সমাজকল্যাণ সংঘ</span>
+          <span style="display:block;font-family:var(--font-english);font-size:0.55em;font-weight:500;opacity:0.85;">Ideal Social Welfare</span>
+        </div>
+      </a>
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#hero"><span class="lang-bn">হোম</span><span class="lang-en">Home</span></a></li>
+        <li><a href="#about"><span class="lang-bn">সম্পর্কে</span><span class="lang-en">About</span></a></li>
+        <li><a href="#programs"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programs</span></a></li>
+        <li><a href="#gallery"><span class="lang-bn">গ্যালারি</span><span class="lang-en">Gallery</span></a></li>
+        <li><a href="#involved"><span class="lang-bn">যুক্ত হন</span><span class="lang-en">Get Involved</span></a></li>
+        <li><a href="#contact"><span class="lang-bn">যোগাযোগ</span><span class="lang-en">Contact</span></a></li>
+      </ul>
+      <div class="navbar__right">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lang-toggle__text">EN</span>
+        </button>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <ul class="navbar__mobile-menu" id="mobileMenu">
+        <li><a href="#hero"><span class="lang-bn">হোম</span><span class="lang-en">Home</span></a></li>
+        <li><a href="#about"><span class="lang-bn">সম্পর্কে</span><span class="lang-en">About</span></a></li>
+        <li><a href="#programs"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programs</span></a></li>
+        <li><a href="#gallery"><span class="lang-bn">গ্যালারি</span><span class="lang-en">Gallery</span></a></li>
+        <li><a href="#involved"><span class="lang-bn">যুক্ত হন</span><span class="lang-en">Get Involved</span></a></li>
+        <li><a href="#contact"><span class="lang-bn">যোগাযোগ</span><span class="lang-en">Contact</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__wave">
+    <div class="hero__wave-circle"></div>
+    <div class="hero__wave-circle"></div>
+    <div class="hero__wave-circle"></div>
+  </div>
+  <div class="hero__slider" id="heroSlider">
+    <div class="hero__track" id="heroTrack">
+      <!-- Slide 1 -->
+      <div class="hero__slide" style="background-image:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/653710124_935313285924575_8930837183881990808_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=hhewP6JUH_gQ7kNvwFrE5zu&_nc_oc=Adod29znE8Cxdwv35xGLZ3Oc0h4BAx0ontt-rS4ycLJbdiSpeOIHEFBtaIKvmN8rcbE&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=tnRyl8ohy2CUyR8mrmW-1g&_nc_ss=7b289&oh=00_Af49OXFXmBGZ2_-IjchbSoVC-m2NoGVHZ4q7qNHevu0cfg&oe=6A0B15B0')">
+        <div class="hero__slide-content">
+          <div class="hero__slide-badge"><span class="lang-bn">🌿 মনিরামপুর, যশোর</span><span class="lang-en">🌿 Monirampur, Jessore</span></div>
+          <h1 class="hero__slide-title">
+            <span class="lang-bn">আইডিয়াল সমাজকল্যাণ সংঘ</span>
+            <span class="lang-en">Ideal Social Welfare Organisation</span>
+          </h1>
+          <p class="hero__slide-tagline">
+            <span class="lang-bn">একটি স্বতন্ত্র সামাজিক সংগঠন</span>
+            <span class="lang-en">An Independent Social Organisation</span>
+          </p>
+          <div class="hero__slide-buttons">
+            <a href="#about" class="btn btn-primary" data-bn="আমাদের সম্পর্কে" data-en="About Us">আমাদের সম্পর্কে</a>
+            <a href="#contact" class="btn btn-secondary" data-bn="যোগাযোগ করুন" data-en="Contact Us">যোগাযোগ করুন</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero__slide" style="background-image:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/608424269_871871772268727_8994746158948984881_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=KioItoegcKUQ7kNvwGFxOrX&_nc_oc=Adoepy4X_UkSyInRQHxLEbUi3GbueJt2Lm31W-wztrjV3sFO2QplDWdQ6XN4YBT-fck&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=SeqXjCEDSg9ZmUtGPeRGVQ&_nc_ss=7b289&oh=00_Af5PIbtiuXePKbOuTEC01tcnIpGxhLpVoy8BmzbfpjPI6g&oe=6A0B3CFE')">
+        <div class="hero__slide-content">
+          <div class="hero__slide-badge"><span class="lang-bn">🤝 সাহায্য ও একতা</span><span class="lang-en">🤝 Help & Unity</span></div>
+          <h1 class="hero__slide-title">
+            <span class="lang-bn">একতার মাধ্যমে সমাজ পরিবর্তন</span>
+            <span class="lang-en">Changing Society Through Unity</span>
+          </h1>
+          <p class="hero__slide-tagline">
+            <span class="lang-bn">আমরা মনিরামপুরের মানুষের জীবনমান উন্নয়নে কাজ করছি</span>
+            <span class="lang-en">We are working to improve lives in Monirampur</span>
+          </p>
+          <div class="hero__slide-buttons">
+            <a href="#programs" class="btn btn-primary" data-bn="আমাদের কার্যক্রম" data-en="Our Programs">আমাদের কার্যক্রম</a>
+            <a href="#involved" class="btn btn-secondary" data-bn="যুক্ত হন" data-en="Get Involved">যুক্ত হন</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero__slide" style="background-image:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/494122459_677676031688303_6870585064398515165_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3-y44q-9Y5UQ7kNvwF9Hlq4&_nc_oc=AdpsT37--_Myy2t8aqHPe5_HbNb_LV7F1eThnJHYr0Jh9GxPifLJEiA-wNSrILK5uro&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=O8TkCnoEEcSod-ylkLSsCA&_nc_ss=7b289&oh=00_Af47e3jZ5m-0lIyHm7CGd1YkOrlXraqpVIN9qtftamVOhw&oe=6A0B40DA')">
+        <div class="hero__slide-content">
+          <div class="hero__slide-badge"><span class="lang-bn">📚 শিক্ষা ও উন্নয়ন</span><span class="lang-en">📚 Education & Development</span></div>
+          <h1 class="hero__slide-title">
+            <span class="lang-bn">শিক্ষার আলোয় আলোকিত ভবিষ্যৎ</span>
+            <span class="lang-en">A Brighter Future Through Education</span>
+          </h1>
+          <p class="hero__slide-tagline">
+            <span class="lang-bn">প্রতিটি শিশুর জন্য শিক্ষার সুযোগ নিশ্চিত করি</span>
+            <span class="lang-en">Ensuring learning opportunities for every child</span>
+          </p>
+          <div class="hero__slide-buttons">
+            <a href="#about" class="btn btn-primary" data-bn="আরও জানুন" data-en="Learn More">আরও জানুন</a>
+            <a href="#contact" class="btn btn-secondary" data-bn="যোগাযোগ করুন" data-en="Contact Us">যোগাযোগ করুন</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="hero__arrow hero__arrow--prev" id="heroPrev" aria-label="Previous slide">❮</button>
+    <button class="hero__arrow hero__arrow--next" id="heroNext" aria-label="Next slide">❯</button>
+    <div class="hero__dots" id="heroDots">
+      <button class="hero__dot active" data-index="0" aria-label="Go to slide 1"></button>
+      <button class="hero__dot" data-index="1" aria-label="Go to slide 2"></button>
+      <button class="hero__dot" data-index="2" aria-label="Go to slide 3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section-about" id="about">
+  <div class="container">
+    <h2 class="section-title fade-in"><span class="lang-bn">আমাদের সম্পর্কে</span><span class="lang-en">About Us</span></h2>
+    <p class="section-subtitle fade-in"><span class="lang-bn">আমরা মনিরামপুর, যশোরে একতা, শিক্ষা ও সহানুভূতির মাধ্যমে জীবনমান উন্নয়নে নিবেদিত একটি সম্প্রদায়-ভিত্তিক সংগঠন।</span><span class="lang-en">We are a community-driven organisation dedicated to uplifting lives through unity, education, and compassion in Monirampur, Jessore.</span></p>
+    <div class="about__grid">
+      <div class="about__card fade-in">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/488263697_656856533770253_61589197349994897_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGq4w_Kz8k46NtkbXNWliB5XQLg5E9OMjZdAuDkT04yNlnP-KDdXdg2FwGUITiBGk_148B-i3niz-va7Ss5pu20&_nc_ohc=2FVOAIBKMegQ7kNvwHojQ8H&_nc_oc=Adq44JX2hpn-8ngyqwBG25Wpu1Ix1PvWIu4RrBfXoW5aX2e0qtZe8RK86E4pKAjat-g&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=gmvb05vxmQQPR59j9SNxUw&_nc_ss=7b2a8&oh=00_Af7yxrWzczYOUmY7hrBA0w_UWFbceAW44GDwiE98eG1ynA&oe=6A0B2F67" alt="Community" class="about__card-img">
+        <div class="about__card-body">
+        <div class="about__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+        </div>
+        <h3><span class="lang-bn">সম্প্রদায়</span><span class="lang-en">Community</span></h3>
+        <p class="lang-bn">শক্তিশালী, ঐক্যবদ্ধ সম্প্রদায় গড়ে তোলা যেখানে প্রতিটি কণ্ঠস্বর গুরুত্বপূর্ণ। মনিরামপুরের পরিবারগুলোর জীবনে স্থায়ী পরিবর্তন আনতে একতার শক্তিতে আমরা বিশ্বাস করি।</p>
+        <p class="lang-en">Building strong, united communities where every voice matters. We believe in the power of togetherness to create lasting change for families across Monirampur.</p>
+        </div>
+      </div>
+      <div class="about__card fade-in">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400&h=250&fit=crop" alt="Education" class="about__card-img">
+        <div class="about__card-body">
+        <div class="about__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+        </div>
+        <h3><span class="lang-bn">শিক্ষা</span><span class="lang-en">Education</span></h3>
+        <p class="lang-bn">শিশু ও যুবকদের শিক্ষার সুযোগ প্রদানের মাধ্যমে ক্ষমতায়ন। শিক্ষা হলো অগ্রগতির ভিত্তি, এবং আমরা এটি সবার জন্য সহজলভ্য করতে কাজ করি।</p>
+        <p class="lang-en">Empowering children and youth through learning opportunities. Education is the foundation of progress, and we work to make it accessible to everyone.</p>
+        </div>
+      </div>
+      <div class="about__card fade-in">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/486427353_650805367708703_945596317494539659_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHpXLq1iC-KQD7FiWDL91UTfKzyIwHMKLJ8rPIjAcwoskyDNvMbcRGYcJmjOJir8u8mLVzbT4jSSHacMJz4aquf&_nc_ohc=lNogAPFZjUwQ7kNvwEvZ1y1&_nc_oc=AdqK_Fw_R5Y9FHwZIbbIZiUjaGWBr7O6LSLO14gaUglGbYXS0peD64nPiveMRiPKCxI&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=eQ6Rh_sgYQ0lNUTdwujphw&_nc_ss=7b2a8&oh=00_Af4o0ky9wY-QwsrwP81FMxFqffKTHksq2OIDPYOwRlt9Dg&oe=6A0B3178" alt="Welfare" class="about__card-img">
+        <div class="about__card-body">
+        <div class="about__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <h3><span class="lang-bn">কল্যাণ</span><span class="lang-en">Welfare</span></h3>
+        <p class="lang-bn">প্রয়োজনে সাহায্যের হাত বাড়িয়ে দেওয়া। আমাদের কল্যাণ কর্মসূচিগুলো সমাজের সবচেয়ে সুবিধাবঞ্চিতদের ত্রাণ, স্বাস্থ্যসেবা সহায়তা ও আশা প্রদান করে।</p>
+        <p class="lang-en">Extending a helping hand to those in need. Our welfare programs provide relief, healthcare support, and hope to the most vulnerable members of society.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="section-programs" id="programs">
+  <div class="container">
+    <h2 class="section-title fade-in"><span class="lang-bn">আমাদের কার্যক্রম</span><span class="lang-en">Our Programs</span></h2>
+    <p class="section-subtitle fade-in"><span class="lang-bn">সমর্পণের সাথে আমরা মনিরামপুরের মানুষের সেবায় নিয়োজিত।</span><span class="lang-en">Through dedicated programs, we serve the people of Monirampur with care and commitment.</span></p>
+    <div class="programs__grid">
+      <div class="card-program fade-in">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/488461662_656845587104681_2987481688693036865_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeF_gZY9SUV0tOraMm2LRWVxyT-tIWA21uPJP60hYDbW4wrvTYVq7jdP_k8M8m7nZOb7Gn3_vOaDQ6fWnxOBIVcZ&_nc_ohc=z2y_WgUZB8YQ7kNvwGAp0wB&_nc_oc=AdpSBe9SrsUeIEGGDZvKZvKrsdntJp_6duM_iSMBnHXqR63E2T54uSb01zOfPjhCOU0&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=iUqrfOQIga9v24gBucPzpA&_nc_ss=7b2a8&oh=00_Af5quryKosYWvdpNKj5K8SIhbwJNKpGqd49RC0hVU7AwtQ&oe=6A0B40E7" alt="Relief Aid" class="card-program__img">
+        <div class="card-program__body">
+        <div class="card-program__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+        </div>
+        <h3><span class="lang-bn">ত্রাণ সহায়তা</span><span class="lang-en">Relief Aid</span></h3>
+        <p class="lang-bn">প্রাকৃতিক দুর্যোগ ও দুর্যোগে ক্ষতিগ্রস্ত পরিবারগুলোকে জরুরি খাদ্য, আশ্রয় ও প্রয়োজনীয় সামগ্রী প্রদান করা হয়।</p>
+        <p class="lang-en">Providing emergency food, shelter, and essential supplies to families affected by natural disasters and hardship in the Monirampur area.</p>
+        </div>
+      </div>
+      <div class="card-program fade-in">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/488896532_661707966618443_6228448638935984748_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFwumLMwKabNyzquXGyFKsF6l0CFpI8ZRbqXQIWkjxlFrcw6DZY5W2oXBf0XcGxJyh394d07muHIIH_PHZg1R-S&_nc_ohc=6zuhkyHCzecQ7kNvwFWynMZ&_nc_oc=Adp0j-opuwDl_LkhKPXs0v2zDW_ts9sM7OEfLa0aZxo5-mXhIXh_RNLXnkCxkd8YxRQ&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=oBoo001OfNIA4MHr02pAsQ&_nc_ss=7b2a8&oh=00_Af6t6YnsZQeF2IzaTWEe_KRJNTQJDdwYq8KbjrdHAM-5UA&oe=6A0B466C" alt="Education Support" class="card-program__img">
+        <div class="card-program__body">
+        <div class="card-program__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+        </div>
+        <h3><span class="lang-bn">শিক্ষা সহায়তা</span><span class="lang-en">Education Support</span></h3>
+        <p class="lang-bn">অসহায় শিক্ষার্থীদের বই, স্কুল সরঞ্জাম বিতরণ এবং পড়াশোনার সহায়তা প্রদান করা হয় যাতে প্রতিটি শিশু শিখতে ও বড় হতে পারে।</p>
+        <p class="lang-en">Distributing books, school supplies, and offering tutoring support to underprivileged students so every child has a chance to learn and grow.</p>
+        </div>
+      </div>
+      <div class="card-program fade-in">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/653711829_934481516007752_6790576583199525533_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFHdxV79oO49z9aqVotgGGeDtgScvq4LscO2BJy-rguxwtBqDTFvdxH1kbAu9rn5mTKNp4tKABXM7uiTXfeySmr&_nc_ohc=PZY1b6mC5T8Q7kNvwHhQAwz&_nc_oc=AdpXZ721dge8LarJL7FrWBT9lQRvseJti5aGWNwjIkeZulXdeskInTeobTaY0Q0igrE&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=8ovfyme4qg9K0or99Hxtqw&_nc_ss=7b2a8&oh=00_Af4tU5RlrbFxKOzRZ08nblS9fnagDKLG-xUk7YbFp9E1EA&oe=6A0B4B54" alt="Health Awareness" class="card-program__img">
+        <div class="card-program__body">
+        <div class="card-program__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+        </div>
+        <h3><span class="lang-bn">স্বাস্থ্য সচেতনতা</span><span class="lang-en">Health Awareness</span></h3>
+        <p class="lang-bn">স্বাস্থ্য ক্যাম্প, সচেতনতা কর্মশালা এবং প্রাথমিক চিকিৎসা পরীক্ষার আয়োজন করে গ্রামীণ সম্প্রদায়ে সুস্থতা ও রোগ প্রতিরোধে সহায়তা করা হয়।</p>
+        <p class="lang-en">Organising health camps, awareness workshops, and basic medical check-ups to promote wellbeing and prevent disease in rural communities.</p>
+        </div>
+      </div>
+      <div class="card-program fade-in">
+        <img src="https://images.unsplash.com/photo-1614188862617-c89551f573d5?q=80&w=1282&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Women Empowerment" class="card-program__img">
+        <div class="card-program__body">
+        <div class="card-program__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+        </div>
+        <h3><span class="lang-bn">নারীর ক্ষমতায়ন</span><span class="lang-en">Women Empowerment</span></h3>
+        <p class="lang-bn">দক্ষতা উন্নয়ন প্রশিক্ষণ, সচেতনতা কর্মসূচি এবং অর্থনৈতিক স্বাধীনতার সুযোগ তৈরির মাধ্যমে নারীদের ক্ষমতায়ন করা হয়।</p>
+        <p class="lang-en">Empowering women through skill development training, awareness programs, and creating opportunities for economic independence and self-reliance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section-stats" id="stats">
+  <div class="container">
+    <div class="stats__grid">
+      <div class="stat-item fade-in">
+        <div class="stat-item__number" data-target="500">0</div>
+        <div class="stat-item__label"><span class="lang-bn">পরিবার সাহায্যপ্রাপ্ত</span><span class="lang-en">Families Helped</span></div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-item__number" data-target="1000">0</div>
+        <div class="stat-item__label"><span class="lang-bn">স্বেচ্ছাসেবী</span><span class="lang-en">Volunteers</span></div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-item__number" data-target="10">0</div>
+        <div class="stat-item__label"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programs</span></div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-item__number" data-target="5">0</div>
+        <div class="stat-item__label"><span class="lang-bn">বছরের অভিজ্ঞতা</span><span class="lang-en">Years of Service</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section-gallery" id="gallery">
+  <div class="container">
+    <h2 class="section-title fade-in"><span class="lang-bn">আমাদের গ্যালারি</span><span class="lang-en">Our Gallery</span></h2>
+    <p class="section-subtitle fade-in"><span class="lang-bn">আমাদের কাজ ও সেবার সম্প্রদায়ের কিছু দৃশ্য।</span><span class="lang-en">Glimpses of our work and the communities we serve.</span></p>
+    <div class="gallery__grid">
+      <div class="gallery__item fade-in" aria-label="Community gathering event" data-color="linear-gradient(135deg, #1a6b3a, #2d9254)" data-caption="সম্প্রদায় সমাবেশ — Community Gathering" style="background:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/653710124_935313285924575_8930837183881990808_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGyCH0eWls_mWua2TEqSFf5-In1unvhxkT4ifW6e-HGRM-00CQAbOkz3dciOZgoy6_e9kUeJ0n5Ja8DLMNhV_1K&_nc_ohc=hhewP6JUH_gQ7kNvwFrE5zu&_nc_oc=Adod29znE8Cxdwv35xGLZ3Oc0h4BAx0ontt-rS4ycLJbdiSpeOIHEFBtaIKvmN8rcbE&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=fad9At_OPgw2XI1ZU_XrpA&_nc_ss=7b2a8&oh=00_Af6vEBVzgcxsBlePVqLf8kEmumLwg0x01v-J6w4Toxs5vg&oe=6A0B4DF0') center/cover"></div>
+      <div class="gallery__item fade-in" aria-label="Education support program" data-color="linear-gradient(135deg, #f5a623, #e8932a)" data-caption="শিক্ষা সহায়তা কর্মসূচি — Education Support Program" style="background:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/513681032_721168420672397_4399111293872276918_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHa4LnPgV0xIb4DHyF6cMFcVM9bpTvOujJUz1ulO866MlulDMBisGqHzSxL5wP5cWCljWDQoPs3j7vBa3m3hXyd&_nc_ohc=oID29kfuyggQ7kNvwGPON34&_nc_oc=Adqze8sVgGJqwP4AIx0ZsD52i6Uy1p7-vGRZIJH4HyrKo02JqWhuED_iMUYLJRppm4A&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=eq7JZBvWRf-4-NbZ1GOrcw&_nc_ss=7b2a8&oh=00_Af7AFfD342lfaZPenWfdhruTLcAE2MIqD0_E1ENhP-O0Sw&oe=6A0B224F') center/cover"></div>
+      <div class="gallery__item fade-in" aria-label="Relief distribution" data-color="linear-gradient(135deg, #1a6b3a, #0d4a25)" data-caption="ত্রাণ বিতরণ — Relief Distribution" style="background:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/488581251_657094263746480_7368188379971290874_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFiSwZvuSJLxXLFJC3Zb4w3Mjhl7ZVKfWMyOGXtlUp9Y4g5Si5MNJShsQH55_XJ8wWFMVr3be5LTHekF8nO6xBE&_nc_ohc=jLVtPS-R08cQ7kNvwFm72K5&_nc_oc=AdqNF19HbxiVQZwjgP2bfmX9RL0rvIvNwqTY41eqJqBzbJQiVNrAGtKvSkag0zPRd-Y&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=mJpSFdJR3ngoTDxn6cYgnw&_nc_ss=7b2a8&oh=00_Af4xZV9wcELPjk9fUv9UEdjucFPKpCUzFvnPVrzIE7ZR-Q&oe=6A0B3B91') center/cover"></div>
+      <div class="gallery__item fade-in" aria-label="Health awareness camp" data-color="linear-gradient(135deg, #2d9254, #1a6b3a)" data-caption="স্বাস্থ্য ক্যাম্প — Health Camp" style="background:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/473214647_626125816751621_8825025855092220778_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHF6RWj4nm9fqOrXXk-32i4oyRr3-5rXRSjJGvf7mtdFIwmRdCE2U0Fnz7YfEhlUQqXzhhsc8cYkHYxEXx5PlF3&_nc_ohc=H9ay5CeU8lUQ7kNvwF4NOhu&_nc_oc=Adp2tZ7oNSLY6HWWertertv7qLQMpcd66D0ifpG638wVD1Qm6pwag5YxVfW9-f9vrl8&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=c5yBajFUtQEBJjk42D7KWQ&_nc_ss=7b2a8&oh=00_Af6PX0eLWgL1Ee19VwyLyRT2VOy6S-3bS7pouRPCGtPfYw&oe=6A0B3C87') center/cover"></div>
+      <div class="gallery__item fade-in" aria-label="Women empowerment training" data-color="linear-gradient(135deg, #e8932a, #f5a623)" data-caption="নারীর ক্ষমতায়ন প্রশিক্ষণ — Women Empowerment Training" style="background:url('https://images.unsplash.com/photo-1722932620084-8f308ab8ee9a?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover"></div>
+      <div class="gallery__item fade-in" aria-label="Volunteer team" data-color="linear-gradient(135deg, #0d4a25, #2d9254)" data-caption="স্বেচ্ছাসেবী দল — Volunteer Team" style="background:url('https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/487304567_656856630436910_8506917044194848038_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGNwLxdNK9t7uUwvURxk9TVi4SyHgoMvp2LhLIeCgy-nUiohWI5AC1Su75gVlPjo8dBhMHNErVxsmAOP-KvQWps&_nc_ohc=vIqzNF1kIzwQ7kNvwE4sCIo&_nc_oc=AdpJ-AODAkikNfdUg4pVhibkjarwlIiL868SxcAJWNMfJgexS5Hl8q4Tm4sI7p19NsA&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=YZVWb7DHtrIx--04TnPERA&_nc_ss=7b2a8&oh=00_Af78CskUbWKrYaZdpyx9PWNQjDo0RPUes981h3XRW3ueJQ&oe=6A0B3B23') center/cover"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+  <div>
+    <div class="lightbox__content" id="lightboxContent"></div>
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </div>
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+</div>
+
+<!-- GET INVOLVED -->
+<section class="section-involved" id="involved">
+  <div class="container">
+    <h2 class="section-title fade-in"><span class="lang-bn">যুক্ত হন</span><span class="lang-en">Get Involved</span></h2>
+    <p class="section-subtitle fade-in"><span class="lang-bn">সমাজে প্রকৃত পরিবর্তন আনতে আমাদের সাথে হাত মিলিয়ে নিন।</span><span class="lang-en">Join hands with us to make a real difference in the community.</span></p>
+    <div class="involved__content">
+      <div class="involved__info fade-in">
+        <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-6/488274078_656856873770219_7787842705898292189_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeE3O3EewuNLKM0DLlvnDm0qzzsf23sVGO3POx_bexUY7UrrOpGBw5eci78JMmvWtamQUWqHiR8DuLiIfgxAP5yC&_nc_ohc=qtPE7y_lLvQQ7kNvwGguBch&_nc_oc=Ado2Eo_jQY3uuwlu1zY-8ZhMpUCVK_u1MbJgLbPlUR4azmxPupDRLZKsUX6pjz18yC8&_nc_zt=23&_nc_ht=scontent.fdac154-1.fna&_nc_gid=ilcaLIxgslFRxlsCgIYK-Q&_nc_ss=7b2a8&oh=00_Af48W-SM-hoXC9rRzuTgdui-DAZZ6xUP0HCsjfKHOYiaJQ&oe=6A0B2A60" alt="Volunteers" class="involved__image">
+        <h3><span class="lang-bn">স্বেচ্ছাসেবী হন</span><span class="lang-en">Become a Volunteer</span></h3>
+        <p class="lang-bn">আপনার সময় ও দক্ষতা জীবন পরিবর্তন করতে পারে। আপনি শেখাতে পারেন, অনুষ্ঠান আয়োজন করতে পারেন, বা সাহায্যের হাত বাড়িয়ে দিতে পারেন — আমাদের অভিযানে আপনার জন্য একটি জায়গা আছে।</p>
+        <p class="lang-en">Your time and skills can transform lives. Whether you can teach, organise events, or simply lend a helping hand — there is a place for you in our mission.</p>
+        <ul>
+          <li data-bn="আমাদের সম্প্রদায় প্রচার কর্মসূচিতে যোগ দিন" data-en="Join our community outreach programs">আমাদের সম্প্রদায় প্রচার কর্মসূচিতে যোগ দিন</li>
+          <li data-bn="শিক্ষা ও স্বাস্থ্য ক্যাম্প আয়োজনে সাহায্য করুন" data-en="Help organise education and health camps">শিক্ষা ও স্বাস্থ্য ক্যাম্প আয়োজনে সাহায্য করুন</li>
+          <li data-bn="ত্রাণ বিতরণ অভিযানে সহায়তা করুন" data-en="Support during relief distribution drives">ত্রাণ বিতরণ অভিযানে সহায়তা করুন</li>
+          <li data-bn="আপনার পেশাদার দক্ষতা অবদান রাখুন" data-en="Contribute your professional skills">আপনার পেশাদার দক্ষতা অবদান রাখুন</li>
+        </ul>
+        <h3><span class="lang-bn">অনুদান দিন</span><span class="lang-en">Make a Donation</span></h3>
+        <p class="lang-bn">প্রতিটি অবদান, বড় হোক বা ছোট, আমাদের কাজ চালিয়ে যেতে সাহায্য করে। আপনার উদারতা সরাসরি মনিরামপুরের অসহায় পরিবারগুলোকে সহায়তা করে।</p>
+        <p class="lang-en">Every contribution, big or small, helps us continue our work. Your generosity directly supports families in need across Monirampur.</p>
+      </div>
+      <div class="volunteer-form fade-in">
+        <h3><span class="lang-bn">স্বেচ্ছাসেবী ফর্ম</span><span class="lang-en">Volunteer Form</span></h3>
+        <form id="volunteerForm" novalidate>
+          <div class="form-group" id="nameGroup">
+            <label for="volName" data-bn="পুরো নাম" data-en="Full Name">পুরো নাম</label>
+            <input type="text" id="volName" name="name" data-placeholder-bn="আপনার নাম লিখুন" data-placeholder-en="Enter your full name" placeholder="আপনার নাম লিখুন" required>
+            <div class="form-error" data-bn="অনুগ্রহ করে আপনার পুরো নাম লিখুন।" data-en="Please enter your full name.">অনুগ্রহ করে আপনার পুরো নাম লিখুন।</div>
+          </div>
+          <div class="form-group" id="phoneGroup">
+            <label for="volPhone" data-bn="ফোন নম্বর" data-en="Phone Number">ফোন নম্বর</label>
+            <input type="tel" id="volPhone" name="phone" data-placeholder-bn="০১XXXXXXXXX" data-placeholder-en="01XXXXXXXXX" placeholder="০১XXXXXXXXX" required>
+            <div class="form-error" data-bn="একটি বৈধ ফোন নম্বর লিখুন (সর্বনিম্ন ১১ সংখ্যা)।" data-en="Please enter a valid phone number (min 11 digits).">একটি বৈধ ফোন নম্বর লিখুন (সর্বনিম্ন ১১ সংখ্যা)।</div>
+          </div>
+          <div class="form-group" id="messageGroup">
+            <label for="volMessage" data-bn="বার্তা" data-en="Message">বার্তা</label>
+            <textarea id="volMessage" name="message" data-placeholder-bn="আপনার বার্তা লিখুন..." data-placeholder-en="Write your message..." placeholder="আপনার বার্তা লিখুন..." required></textarea>
+            <div class="form-error" data-bn="অনুগ্রহ করে একটি বার্তা লিখুন।" data-en="Please enter a message.">অনুগ্রহ করে একটি বার্তা লিখুন।</div>
+          </div>
+          <button type="submit" class="btn btn-primary" data-bn="জমা দিন" data-en="Submit">জমা দিন</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section-contact" id="contact">
+  <div class="container">
+    <h2 class="section-title fade-in"><span class="lang-bn">যোগাযোগ</span><span class="lang-en">Contact Us</span></h2>
+    <p class="section-subtitle fade-in"><span class="lang-bn">আমরা আপনার কথা শুনতে চাই। যেকোনো সময় যোগাযোগ করুন।</span><span class="lang-en">We would love to hear from you. Reach out anytime.</span></p>
+    <div class="contact__grid">
+      <div class="contact__info fade-in">
+        <div class="contact__item">
+          <div class="contact__item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <div>
+            <h4><span class="lang-bn">ফোন</span><span class="lang-en">Phone</span></h4>
+            <p><a href="tel:+8801620284599">01620-284599</a></p>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div>
+            <h4><span class="lang-bn">ইমেইল</span><span class="lang-en">Email</span></h4>
+            <p><a href="mailto:unityoftuniaghara@gmail.com">unityoftuniaghara@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <h4><span class="lang-bn">অবস্থান</span><span class="lang-en">Location</span></h4>
+            <p>Monirampur, Jessore, Bangladesh</p>
+          </div>
+        </div>
+        <div class="contact__social">
+          <a href="https://www.facebook.com/reza.humanwalfare.com.bd" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+      <div class="contact__map fade-in">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58749.36614504096!2d89.4272!3d23.0482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff09aaa%3A0xb9e18a87c2a6b4e7!2sManirampur%2C%20Bangladesh!5e0!3m2!1sen!2sbd!4v1700000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing Monirampur, Jessore, Bangladesh" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <img src="https://scontent.fdac154-1.fna.fbcdn.net/v/t39.30808-1/489915795_663479343107972_5772554673932760917_n.jpg?stp=c67.0.546.546a_dst-jpg_s480x480_tt6&_nc_cat=102&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=jsVmBfe-sQ4Q7kNvwEZsD-K&_nc_oc=AdqAcSJfV1CuHZpZtkvkYxWlsF787rzxqnazQvI_5tBhEtgNCgp_XRjfbY0GHc7HPNM&_nc_zt=24&_nc_ht=scontent.fdac154-1.fna&_nc_gid=44WM_SBu0rHlBAvbdLGVKw&_nc_ss=7b289&oh=00_Af4nQ_eEU04zsxxEbC1O6hVBmhQ80-RxRR48Zyy5GOktZg&oe=6A0B3AE7" alt="Logo">
+            <div>
+              <h3><span class="lang-bn">আইডিয়াল সমাজকল্যাণ সংঘ</span><span class="lang-en">Ideal Social Welfare Organisation</span></h3>
+            </div>
+          </div>
+          <p><span class="lang-bn">একটি স্বতন্ত্র সামাজিক সংগঠন — মনিরামপুর, যশোর, বাংলাদেশে সম্প্রদায় উন্নয়ন, শিক্ষা ও কল্যাণে নিবেদিত।</span><span class="lang-en">An independent social organisation dedicated to community development, education, and welfare in Monirampur, Jessore, Bangladesh.</span></p>
+          <div class="footer__social-links">
+            <a href="https://www.facebook.com/reza.humanwalfare.com.bd" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="mailto:unityoftuniaghara@gmail.com" class="footer__social-link" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+            <a href="tel:+8801620284599" class="footer__social-link" aria-label="Phone">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </a>
+          </div>
+          <div class="footer__badge"><span class="lang-bn">সবসময় খোলা</span><span class="lang-en">Always Open</span></div>
+        </div>
+        <div class="footer__nav">
+          <h4><span class="lang-bn">দ্রুত লিঙ্ক</span><span class="lang-en">Quick Links</span></h4>
+          <ul>
+            <li><a href="#hero"><span class="lang-bn">হোম</span><span class="lang-en">Home</span></a></li>
+            <li><a href="#about"><span class="lang-bn">সম্পর্কে</span><span class="lang-en">About</span></a></li>
+            <li><a href="#programs"><span class="lang-bn">কার্যক্রম</span><span class="lang-en">Programs</span></a></li>
+            <li><a href="#gallery"><span class="lang-bn">গ্যালারি</span><span class="lang-en">Gallery</span></a></li>
+            <li><a href="#involved"><span class="lang-bn">যুক্ত হন</span><span class="lang-en">Get Involved</span></a></li>
+          </ul>
+        </div>
+        <div class="footer__nav">
+          <h4><span class="lang-bn">যোগাযোগ</span><span class="lang-en">Contact</span></h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+8801620284599">01620-284599</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <a href="mailto:unityoftuniaghara@gmail.com">unityoftuniaghara@gmail.com</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Monirampur, Jessore</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer__bottom">
+      <p>© 2024 আইডিয়াল সমাজকল্যাণ সংঘ — Ideal Social Welfare Organisation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+'use strict';
+
+// ===== LANGUAGE TOGGLE =====
+localStorage.removeItem('siteLang');
+let currentLang = 'bn';
+const langToggle = document.getElementById('langToggle');
+const langToggleText = langToggle.querySelector('.lang-toggle__text');
+
+const applyLanguage = (lang) => {
+  currentLang = lang;
+  localStorage.setItem('siteLang', lang);
+
+  if (lang === 'en') {
+    document.body.classList.add('lang-en');
+    document.documentElement.lang = 'en';
+    langToggleText.textContent = 'বাংলা';
+  } else {
+    document.body.classList.remove('lang-en');
+    document.documentElement.lang = 'bn';
+    langToggleText.textContent = 'EN';
+  }
+
+  // Update buttons with data attributes
+  document.querySelectorAll('[data-bn][data-en]').forEach(el => {
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') return;
+    el.textContent = el.getAttribute(`data-${lang}`);
+  });
+
+  // Update placeholders
+  document.querySelectorAll('[data-placeholder-bn]').forEach(el => {
+    el.placeholder = el.getAttribute(`data-placeholder-${lang}`);
+  });
+
+  // Update form error messages
+  document.querySelectorAll('.form-error[data-bn][data-en]').forEach(el => {
+    el.textContent = el.getAttribute(`data-${lang}`);
+  });
+};
+
+langToggle.addEventListener('click', () => {
+  applyLanguage(currentLang === 'bn' ? 'en' : 'bn');
+});
+
+// Apply saved language on load
+applyLanguage(currentLang);
+
+// ===== HERO SLIDER =====
+const heroTrack = document.getElementById('heroTrack');
+const heroPrev = document.getElementById('heroPrev');
+const heroNext = document.getElementById('heroNext');
+const heroDots = document.querySelectorAll('.hero__dot');
+const heroSlider = document.getElementById('heroSlider');
+const totalSlides = 3;
+let currentSlide = 0;
+let sliderInterval = null;
+
+const goToSlide = (index) => {
+  currentSlide = ((index % totalSlides) + totalSlides) % totalSlides;
+  heroTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+  heroDots.forEach((dot, i) => {
+    dot.classList.toggle('active', i === currentSlide);
+  });
+};
+
+const startAutoplay = () => {
+  stopAutoplay();
+  sliderInterval = setInterval(() => goToSlide(currentSlide + 1), 5000);
+};
+
+const stopAutoplay = () => {
+  if (sliderInterval) clearInterval(sliderInterval);
+};
+
+heroPrev.addEventListener('click', () => {
+  goToSlide(currentSlide - 1);
+  startAutoplay();
+});
+
+heroNext.addEventListener('click', () => {
+  goToSlide(currentSlide + 1);
+  startAutoplay();
+});
+
+heroDots.forEach(dot => {
+  dot.addEventListener('click', () => {
+    goToSlide(parseInt(dot.dataset.index, 10));
+    startAutoplay();
+  });
+});
+
+heroSlider.addEventListener('mouseenter', stopAutoplay);
+heroSlider.addEventListener('mouseleave', startAutoplay);
+
+let touchStartX = 0;
+let touchEndX = 0;
+
+heroSlider.addEventListener('touchstart', (e) => {
+  touchStartX = e.changedTouches[0].screenX;
+  stopAutoplay();
+}, { passive: true });
+
+heroSlider.addEventListener('touchend', (e) => {
+  touchEndX = e.changedTouches[0].screenX;
+  const diff = touchStartX - touchEndX;
+  if (Math.abs(diff) > 50) {
+    if (diff > 0) goToSlide(currentSlide + 1);
+    else goToSlide(currentSlide - 1);
+  }
+  startAutoplay();
+}, { passive: true });
+
+startAutoplay();
+
+// ===== NAVBAR =====
+const navbar = document.getElementById('navbar');
+const backToTop = document.getElementById('backToTop');
+
+const handleScroll = () => {
+  const scrollY = window.scrollY;
+  navbar.classList.toggle('scrolled', scrollY > 50);
+  backToTop.classList.toggle('visible', scrollY > 400);
+};
+
+window.addEventListener('scroll', handleScroll, { passive: true });
+
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Hamburger menu
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+// Active nav link on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinksDesktop = document.querySelectorAll('#navLinks a');
+const navLinksMobile = document.querySelectorAll('#mobileMenu a');
+
+const updateActiveLink = () => {
+  const scrollPos = window.scrollY + 100;
+  sections.forEach(section => {
+    const top = section.offsetTop;
+    const height = section.offsetHeight;
+    const id = section.getAttribute('id');
+    if (scrollPos >= top && scrollPos < top + height) {
+      navLinksDesktop.forEach(a => a.classList.remove('active'));
+      navLinksMobile.forEach(a => a.classList.remove('active'));
+      document.querySelectorAll(`#navLinks a[href="#${id}"]`).forEach(a => a.classList.add('active'));
+      document.querySelectorAll(`#mobileMenu a[href="#${id}"]`).forEach(a => a.classList.add('active'));
+    }
+  });
+};
+
+window.addEventListener('scroll', updateActiveLink, { passive: true });
+
+// ===== FADE-IN ANIMATIONS =====
+const fadeElements = document.querySelectorAll('.fade-in');
+
+const fadeObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      fadeObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+fadeElements.forEach(el => fadeObserver.observe(el));
+
+// ===== STATS COUNTER =====
+const statNumbers = document.querySelectorAll('.stat-item__number');
+
+const animateCounter = (el) => {
+  const target = parseInt(el.dataset.target, 10);
+  const duration = 2000;
+  const step = target / (duration / 16);
+  let current = 0;
+
+  const updateCount = () => {
+    current += step;
+    if (current < target) {
+      el.textContent = Math.floor(current) + '+';
+      requestAnimationFrame(updateCount);
+    } else {
+      el.textContent = target + '+';
+    }
+  };
+
+  requestAnimationFrame(updateCount);
+};
+
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounter(entry.target);
+      statsObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+statNumbers.forEach(el => statsObserver.observe(el));
+
+// ===== GALLERY LIGHTBOX =====
+const galleryItems = document.querySelectorAll('.gallery__item');
+const lightbox = document.getElementById('lightbox');
+const lightboxContent = document.getElementById('lightboxContent');
+const lightboxCaption = document.getElementById('lightboxCaption');
+const lightboxClose = document.getElementById('lightboxClose');
+
+galleryItems.forEach(item => {
+  item.addEventListener('click', () => {
+    const bgStyle = item.style.background;
+    if (bgStyle && bgStyle.includes('url')) {
+      const urlMatch = bgStyle.match(/url\(['"]?([^'"]+)['"]?\)/);
+      if (urlMatch) {
+        lightboxContent.style.background = `url('${urlMatch[1]}') center/cover`;
+      } else {
+        lightboxContent.style.background = item.dataset.color;
+      }
+    } else {
+      lightboxContent.style.background = item.dataset.color;
+    }
+    lightboxCaption.textContent = item.dataset.caption;
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+});
+
+const closeLightbox = () => {
+  lightbox.classList.remove('open');
+  document.body.style.overflow = '';
+};
+
+lightboxClose.addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox) closeLightbox();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+});
+
+// ===== FORM VALIDATION & TOAST =====
+const form = document.getElementById('volunteerForm');
+const toast = document.getElementById('toast');
+
+const showToast = (message) => {
+  toast.textContent = message;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 4000);
+};
+
+const clearFormErrors = () => {
+  document.querySelectorAll('.form-group').forEach(g => g.classList.remove('error'));
+};
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  clearFormErrors();
+
+  const name = document.getElementById('volName').value.trim();
+  const phone = document.getElementById('volPhone').value.trim();
+  const message = document.getElementById('volMessage').value.trim();
+  let isValid = true;
+
+  if (!name) {
+    document.getElementById('nameGroup').classList.add('error');
+    isValid = false;
+  }
+
+  const phoneDigits = phone.replace(/[\s\-]/g, '');
+  if (!phoneDigits || !/^\d+$/.test(phoneDigits) || phoneDigits.length < 11) {
+    document.getElementById('phoneGroup').classList.add('error');
+    isValid = false;
+  }
+
+  if (!message) {
+    document.getElementById('messageGroup').classList.add('error');
+    isValid = false;
+  }
+
+  if (isValid) {
+    const msg = currentLang === 'en'
+      ? '✓ Thank you! Your message has been submitted successfully.'
+      : '✓ ধন্যবাদ! আপনার বার্তা সফলভাবে জমা হয়েছে।';
+    showToast(msg);
+    form.reset();
+    // Re-apply placeholders after reset
+    document.querySelectorAll('[data-placeholder-bn]').forEach(el => {
+      el.placeholder = el.getAttribute(`data-placeholder-${currentLang}`);
+    });
+  }
+});
+
+// Initialize
+handleScroll();
+updateActiveLink();
+</script>
+</body>
+</html>
